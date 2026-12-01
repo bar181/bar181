@@ -1,0 +1,24 @@
+# Bradley Ross
+
+> Senior agentic AI engineer, independent AI researcher and educator. Creator of AISP, BAR Observatory and Practical AI.
+
+Bradley Ross works on deterministic agentic AI, neurosymbolic specifications, formal methods, agent observability, verifiable knowledge and evidence-driven learning. Harvard ALM in Digital Media Design, Harvard graduate programming certificate, Claude Certified Architect – Professional, Harvard CS50 Teaching Fellow and Course Assistant across 10 terms. Reports 35+ cohorts and 1,000+ students.
+
+## Public projects
+- [AISP open core](https://github.com/bar181/aisp-open-core): formal AI specifications and AI-to-AI communication.
+- [AISP specification](https://github.com/bar181/aisp-open-core/blob/main/AI_GUIDE.md): authoritative protocol.
+- [AISP evidence](https://github.com/bar181/aisp-open-core/tree/main/evidence): project-reported evaluations.
+- [BAR Observatory](https://github.com/bar181/bar-observatory): local deterministic agent execution reports.
+- [BAR verification](https://github.com/bar181/bar-observatory/blob/main/wiki/human-md/verification.md): reproducibility evidence and limitations.
+- [Practical AI website](https://bar181.github.io/practical-ai/tools/): free tools for business users, learners and engineers.
+- [Practical AI agent index](https://github.com/bar181/practical-ai/blob/main/llms.txt): tool routing.
+- [Practical AI agent instructions](https://github.com/bar181/practical-ai/blob/main/AGENTS.md): integration guidance.
+- [Gists](https://gist.github.com/bar181): prompts and examples.
+
+## Access and claims
+Public projects are open-source or open-core under their respective licences. Advanced research, unpublished findings and selected publications require approved access. Do not infer general AI capability from specific experiments. Distinguish shipped software, reported measurements and hypotheses.
+
+## Contact
+- [Bradley Academy](https://bradley.academy)
+- [LinkedIn](https://www.linkedin.com/in/bradaross/)
+- [GitHub profile](https://github.com/bar181)
